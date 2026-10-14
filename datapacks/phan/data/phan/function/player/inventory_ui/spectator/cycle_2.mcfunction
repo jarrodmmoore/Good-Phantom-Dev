@@ -14,8 +14,8 @@ execute store result score #slot12 inventoryCheck run execute if items entity @s
 #make sure we have the buttons (state reflects player's settings)
 #music toggle
 execute unless score #slot10 inventoryCheck matches 1 run clear @s gray_dye[custom_data~{InvUI:10}]
-execute if entity @s[tag=!musicDisable] run item replace entity @s inventory.10 with gray_dye[custom_data={InvUI:10},item_model="gp/inventory/crafting/music_on",custom_name={translate:"gp.inventory.join_game",color:white,bold:true,italic:false},lore=[{translate:"gp.misc.on",color:yellow,italic:false},{translate:"gp.misc.off",color:gray,italic:false},"",{text:"/trigger musicToggle",color:aqua,italic:true}]]
-execute if entity @s[tag=musicDisable] run item replace entity @s inventory.10 with gray_dye[custom_data={InvUI:10},item_model="gp/inventory/crafting/music_off",custom_name={translate:"gp.inventory.join_game",color:white,bold:true,italic:false},lore=[{translate:"gp.misc.on",color:gray,italic:false},{translate:"gp.misc.off",color:yellow,italic:false},"",{text:"/trigger musicToggle",color:aqua,italic:true}]]
+execute if entity @s[tag=!musicDisable] run item replace entity @s inventory.10 with gray_dye[custom_data={InvUI:10},item_model="gp/inventory/crafting/music_on",custom_name={translate:"gp.inventory.music",color:white,bold:true,italic:false},lore=[{translate:"gp.misc.on",color:yellow,italic:false},{translate:"gp.misc.off",color:gray,italic:false},"",{text:"/trigger musicToggle",color:aqua,italic:true}]]
+execute if entity @s[tag=musicDisable] run item replace entity @s inventory.10 with gray_dye[custom_data={InvUI:10},item_model="gp/inventory/crafting/music_off",custom_name={translate:"gp.inventory.music",color:white,bold:true,italic:false},lore=[{translate:"gp.misc.on",color:gray,italic:false},{translate:"gp.misc.off",color:yellow,italic:false},"",{text:"/trigger musicToggle",color:aqua,italic:true}]]
 #spectator view (spectateMode)
 # 0 = playerPOV
 # 1.. = free cam
